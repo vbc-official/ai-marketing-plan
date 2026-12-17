@@ -1,6 +1,6 @@
-# AI Marketing Plan (`AI-13`)
+# AI Marketing Plan
 
-> **Lập kế hoạch tiếp thị theo mục tiêu và kênh.** — Dành cho **Đội marketing** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Marketing, Business`
+> **Lập kế hoạch tiếp thị theo mục tiêu và kênh.** - Dành cho **Đội marketing** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Marketing, Business`
 
 Lập kế hoạch tiếp thị theo mục tiêu và kênh.
 
@@ -15,16 +15,12 @@ Lập kế hoạch tiếp thị theo mục tiêu và kênh.
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Chuẩn hóa mục tiêu (SMART / OKR Alignment)**
-2. **Xác định ICP, Buyer Persona & Thông điệp cốt lõi**
-3. **Thiết kế Phễu & Cơ cấu Kênh (Funnel & Channel Mix)**
-4. **Phân bổ ngân sách & Đặt KPI theo kênh (Budget & KPI Matrix)**
-5. **Lập lộ trình thực thi 90 ngày (90-Day Execution Roadmap)**
+1. Tham chiếu nhanh chọn kênh theo quy mô ngân sách
 
 ## Tài liệu bên trong
 
-- [skills/ai-marketing-plan/SKILL.md](./skills/ai-marketing-plan/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-marketing-plan/references/templates.md](./skills/ai-marketing-plan/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-marketing-plan/SKILL.md](./skills/ai-marketing-plan/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-marketing-plan/references/templates.md](./skills/ai-marketing-plan/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -46,5 +42,5 @@ Chép thư mục `skills/ai-marketing-plan/` vào thư mục skills tương ứn
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
