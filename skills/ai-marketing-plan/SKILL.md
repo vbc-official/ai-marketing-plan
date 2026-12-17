@@ -16,6 +16,8 @@ metadata:
 
 # AI Marketing Plan
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill chiến lược giúp đội ngũ marketing, growth lead và chủ doanh nghiệp chuyển hóa mục tiêu kinh doanh thành kế hoạch tiếp thị thực thi được ngay: từ chân dung khách hàng (ICP), phễu chuyển đổi, cơ cấu kênh và ngân sách, đến bộ KPI đo lường và lộ trình hành động 90 ngày.
 
 ## Khi nào kích hoạt (When to Use)
