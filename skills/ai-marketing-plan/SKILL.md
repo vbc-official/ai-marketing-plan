@@ -1,7 +1,7 @@
 ---
 name: ai-marketing-plan
 description: >-
-  Use when applying AI Marketing Plan: Lập kế hoạch tiếp thị theo mục tiêu SMART/OKR, xác định ICP/Persona, thiết kế phễu AARRR/See-Think-Do-Care, phân bổ ngân sách đa kênh (Meta, TikTok, Google, SEO, KOL/KOC, Zalo) và lộ trình 90 ngày.
+  Use when you need to build multi-channel marketing plans by goal | Kích hoạt khi cần lập kế hoạch tiếp thị theo mục tiêu và kênh.
 ---
 
 # AI Marketing Plan

@@ -51,6 +51,14 @@ Copy `skills/ai-marketing-plan/` into `~/.gemini/config/skills/`, `~/.claude/ski
 - *"Xác định ICP (Ideal Customer Profile), Buyer Persona và thông điệp chủ đạo cho từng nhóm khách hàng"*
 - *"Phân bổ ngân sách và lựa chọn kênh phù hợp tại thị trường Việt Nam/khu vực (Meta Ads, TikTok Ads/Shop, Google Search/PMax, SEO, KOL/KOC, Zalo OA/ZNS)"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Build multi-channel marketing plans by goal
+- **Target Audience:** Marketing Teams
+- **Operating Manual:** See [skills/ai-marketing-plan/SKILL.md](./skills/ai-marketing-plan/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-marketing-plan to build multi-channel marketing plans by goal."*
+
 ---
 
 ## License / Giấy phép
