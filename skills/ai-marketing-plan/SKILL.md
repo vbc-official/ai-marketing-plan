@@ -1,17 +1,7 @@
 ---
 name: ai-marketing-plan
-description: Lập kế hoạch tiếp thị theo mục tiêu SMART/OKR, xác định ICP/Persona, thiết kế phễu AARRR/See-Think-Do-Care, phân bổ ngân sách đa kênh (Meta, TikTok, Google, SEO, KOL/KOC, Zalo) và lộ trình 90 ngày.
-metadata:
-  code: AI-13
-  title: "AI Marketing Plan"
-  group: "Tiềm năng"
-  priority: null
-  target_users: "Đội marketing"
-  menu_categories:
-    - "Popular"
-    - "Marketing"
-    - "Business"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Marketing Plan: Lập kế hoạch tiếp thị theo mục tiêu SMART/OKR, xác định ICP/Persona, thiết kế phễu AARRR/See-Think-Do-Care, phân bổ ngân sách đa kênh (Meta, TikTok, Google, SEO, KOL/KOC, Zalo) và lộ trình 90 ngày.
 ---
 
 # AI Marketing Plan
